@@ -1,31 +1,32 @@
 # Trezza — Payment Portal Platform
 
-## 📦 Product Description
-Trezza is a payments platform offering **zero-fee transactions** and **lightning speed**, built for merchants.  
-The system is an **all-in-one payment portal** where merchants never pay transaction fees.  
+## Project Description
+Trezza is a payments platform offering zero-fee transactions and lightning-fast performance, built for merchants.  
+It provides an all-in-one payment portal where merchants never pay transaction fees.
 
-## ⚙️ Tech Stack
+## Tech Stack
 - React.js + Vite  
 - Tailwind CSS  
-- Node / backend (if applicable)  
-- Deployment via GitHub Pages or similar static hosting
+- Node.js (optional backend)  
+- Deployment via GitHub Pages or static hosting
 
-## 🔋 Key Features
-- Zero-fee payments (no transaction fees for merchants)  
-- Fast processing and responsiveness  
-- Merchant-centric design and workflow  
-- UI modules: hero, features, roadmap, pricing, footer, header, etc.  
-- Responsive, modular, reusable components  
-- Gradient / geometry / styled elements  
+## Features
+- Zero-fee payments  
+- High-speed transaction processing  
+- Merchant-centric workflows  
+- Modern UI modules: hero, features, roadmap, pricing, footer, header  
+- Responsive design with reusable components  
+- Gradients, parallax effects, and advanced layout geometry  
 
-## 🤸 Quick Start
+## Setup and Installation
 
 ### Prerequisites
-- [Git](https://git-scm.com/)  
-- [Node.js](https://nodejs.org/en)  
-- [npm](https://www.npmjs.com/)
+- Git  
+- Node.js  
+- npm
 
-### Cloning the Repository
+### Clone and Install
 ```bash
 git clone git@github.com:angel-rust/trezza.io.git
 cd trezza.io
+npm install
